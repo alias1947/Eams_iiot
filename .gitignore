@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/chroma/
+data/edge_state.json
+*.egg-info/
+.pytest_cache/
+.streamlit/
